@@ -6,4 +6,4 @@
 * [Задачи и роли пользователей](tasks)
 * [Объектная модель](object-model)
 * [Стратегия дизайна](design-strategy)
-* [UML Diagram](specifcation)
+* [UML Diagram](specification)
