@@ -10,7 +10,6 @@ rectangle Blog {
     usecase "Edit Article" as UC4
     usecase "Delete Article" as UC5
     usecase "Publish Article" as UC6
-
 }
 
 bl --> UC1
@@ -23,3 +22,5 @@ UC2 <|-- UC4
 UC2 <|-- UC5
 UC2 <|-- UC6
 @enduml
+
+![](1.png)
