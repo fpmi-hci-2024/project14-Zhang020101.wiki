@@ -6,4 +6,4 @@
 * [Задачи и роли пользователей](tasks)
 * [Объектная модель](object-model)
 * [Стратегия дизайна](design-strategy)
-* [UML Diagram](out\lab3\project14-Zhang020101.wiki\1\1.png)
+* [UML Diagram](..\..\out\lab3\project14-Zhang020101.wiki\1\1.png)
