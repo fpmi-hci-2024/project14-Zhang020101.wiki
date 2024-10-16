@@ -1,0 +1,19 @@
+@startuml
+actor Пользователь as b1
+actor Администратор as b2
+
+usecase "Вход в систему" as UC1
+usecase "Просмотр профиля" as UC2
+usecase "Редактирование профиля" as UC3
+usecase "Удаление аккаунта" as UC4
+
+b1 --> UC1
+b1 --> UC2
+b1 --> UC3
+b1 --> UC4
+
+b2 --> UC1
+b2 --> UC2
+b2 --> UC3
+b2 --> UC4
+@enduml
