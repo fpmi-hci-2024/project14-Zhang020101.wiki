@@ -37,7 +37,7 @@ stop
 ```
 </details>
 
-![](ActivityDiagram.png)
+![](ActivityDiagram/ActivityDiagram.png)
 
 
 Диаграмма 2: Процесс поставки продукции в Китай
@@ -64,7 +64,7 @@ stop
 ```
 </details>
 
-![](ActivityDiagram-1.png)
+![](ActivityDiagram/ActivityDiagram-1.png)
 
 
 ### Сценарий "Добавить статью"
