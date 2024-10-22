@@ -7,3 +7,5 @@
 * [Объектная модель](object-model)
 * [Стратегия дизайна](design-strategy)
 * [UML Diagram](specification)
+* [Диаграмма вариантов использования](UseCaseDiagram)
+* [Диаграмма деятельности](ActivityDiagram)
