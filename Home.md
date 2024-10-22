@@ -9,3 +9,4 @@
 * [UML Diagram](specification)
 * [Диаграмма вариантов использования](UseCaseDiagram)
 * [Диаграмма деятельности](ActivityDiagram)
+* [Диаграммы классов](ClassDiagram)
