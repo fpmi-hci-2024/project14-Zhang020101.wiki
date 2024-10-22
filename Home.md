@@ -12,3 +12,6 @@
 * [Диаграммы классов](ClassDiagram)
 * [Диаграммы последовательности](SequenceDiagrams)
 * [Диаграмма компонентов](ComponentDiagram)
+* [Диаграмма пакетов](PackageDiagram)
+* [Диаграмма развертывания](DeploymentDiagram)
+* [Схема базы данных](ERDiagram)
