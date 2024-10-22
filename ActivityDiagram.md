@@ -34,6 +34,6 @@ System --> (resetPassword)
 ```
 </details>
 
-![](D:\4s\out\ПЧМИ\lab3\project14-Zhang020101.wiki\ActivityDiagram\ActivityDiagram.png)
+![](ActivityDiagram.png)
 
 ### Сценарий "Добавить статью"
