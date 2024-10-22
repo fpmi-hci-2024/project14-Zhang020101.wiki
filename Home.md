@@ -11,3 +11,4 @@
 * [Диаграмма деятельности](ActivityDiagram)
 * [Диаграммы классов](ClassDiagram)
 * [Диаграммы последовательности](SequenceDiagrams)
+* [Диаграмма компонентов](ComponentDiagram)
