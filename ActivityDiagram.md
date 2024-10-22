@@ -36,7 +36,9 @@ stop
 
 ```
 </details>
+
 ![](ActivityDiagram.png)
+
 
 Диаграмма 2: Процесс поставки продукции в Китай
 <details>
@@ -58,7 +60,6 @@ else (нет)
 endif
 stop
 @enduml
-
 
 ```
 </details>
