@@ -30,7 +30,7 @@ Factory -> Supplier: Confirm receipt of parts
 ```
 </details>
 
-![](SequenceDiagram/SequenceDiagram.png)
+![](SequenceDiagrams\SequenceDiagrams.png)
 
 
 Диаграмма 2. Диаграмма последовательности для заказа текстиля
@@ -53,7 +53,7 @@ Retailer -> Distributor: Confirm receipt
 ```
 </details>
 
-![](SequenceDiagram/SequenceDiagram-1.png)
+![](SequenceDiagrams\SequenceDiagrams-1.png)
 
 
 Диаграмма 3. Диаграмма последовательности для покупки машины
@@ -77,7 +77,7 @@ MachineFactory -> Client: Deliver machine
 ```
 </details>
 
-![](SequenceDiagram/SequenceDiagram-2.png)
+![](SequenceDiagrams\SequenceDiagrams-2.png)
 
 Диаграмма 4. Диаграмма последовательности для производства пищевой продукции
 <details>
@@ -99,7 +99,7 @@ Distributor -> Retailer: Supply food product
 ```
 </details>
 
-![](SequenceDiagram/SequenceDiagram-3.png)
+![](SequenceDiagrams\SequenceDiagrams-3.png)
 
 Диаграмма 5. Диаграмма последовательности для разработки электронного устройства
 <details>
@@ -121,6 +121,6 @@ Customer -> ElectronicsFactory: Confirm delivery
 ```
 </details>
 
-![](SequenceDiagram/SequenceDiagram-4.png)
+![](SequenceDiagrams\SequenceDiagrams-4.png)
 
 ### Сценарий "Добавить статью"
