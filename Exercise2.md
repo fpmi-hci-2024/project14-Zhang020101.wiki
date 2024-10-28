@@ -1,3 +1,3 @@
-* [Крупномасштабное исследование](Exercise2/BigPicture.md)
-* [Моделирование процесса](Exercise2/ProcessModeling.md)
-* [Проектирование](Exercise2/SoftwareDesign.md)
+* [Крупномасштабное исследование](Exercise2/BigPicture)
+* [Моделирование процесса](Exercise2/ProcessModeling)
+* [Проектирование](Exercise2/SoftwareDesign)
