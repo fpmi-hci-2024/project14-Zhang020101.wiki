@@ -15,4 +15,4 @@
 * [Диаграмма пакетов](PackageDiagram)
 * [Диаграмма развертывания](DeploymentDiagram)
 * [Схема базы данных](ERDiagram)
-* [Задание 2](Exercise2/Exercise2)
+* [Задание 2](Exercise2)
