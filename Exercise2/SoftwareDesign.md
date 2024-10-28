@@ -1,3 +1,7 @@
+<details>
+    <summary>Код диаграммы на языке PlantUML</summary>
+    
+```plantuml
 @startuml
 !define EventStorming https://plantuml-libs.github.io/plantuml-libs/eventstorming
 
@@ -8,3 +12,8 @@ package "Управление проектами" {
 }
 
 @enduml
+
+```
+</details>
+
+![](SoftwareDesign\SoftwareDesign.png)
