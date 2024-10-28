@@ -27,4 +27,6 @@ package "Управление проектами" {
 ```
 </details>
 
-![](SoftwareDesign\SoftwareDesign.png)
+![](SoftwareDesign/SoftwareDesign.png)
+
+### Сценарий "Добавить статью"
