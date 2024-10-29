@@ -1,4 +1,6 @@
 
+# Brain Storming and The Plot
+
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
@@ -25,7 +27,7 @@ $renderEventModelingDiagram()
 ![](Exercise3/task3.png)
 
 
-
+# The Story Board
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
@@ -62,7 +64,7 @@ $renderEventModelingDiagram()
 
 ![](Exercise3/task3-1.png)
 
-
+# Identify inputs
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
@@ -103,6 +105,10 @@ $renderEventModelingDiagram()
 </details>
 
 ![](Exercise3/task3-2.png)
+
+
+
+# Organize into swimlanes
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
