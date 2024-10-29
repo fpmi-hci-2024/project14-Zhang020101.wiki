@@ -1,6 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-91a55c6b-7fff-d45a-9b8a-42993dd1bfec"><div dir="ltr" style="margin-left:0pt;" align="left">
 Актор | Use Case
 -- | --
 Пользователь (Покупатель, Менеджер) | UC 0 Войти в систему
@@ -19,7 +16,3 @@
 Менеджер | UC 3.1 Посмотреть список заказов
 Менеджер | UC 3.2.1 Посмотреть заказ
 Менеджер | UC 3.2.2 Изменить состояние заказа
-
-</div><br /></b><!--EndFragment-->
-</body>
-</html>
