@@ -8,3 +8,4 @@
 * [Стратегия дизайна](design-strategy)
 * [UML Diagram](specification)
 * [Лабораторная работа 3](lab3)
+* [Лабораторная работа 4](lab4)
