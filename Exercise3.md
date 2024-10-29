@@ -21,6 +21,7 @@ $renderEventModelingDiagram()
 
 ```
 </details>
+
 ![](Exercise3/task3.png)
 
 
@@ -58,6 +59,7 @@ $renderEventModelingDiagram()
 
 ```
 </details>
+
 ![](Exercise3/task3-1.png)
 
 
@@ -100,13 +102,11 @@ $renderEventModelingDiagram()
 ```
 </details>
 
-
+![](Exercise3/task3-2.png)
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
 ```plantuml
-
-![](Exercise3/task3-2.png)
 
 @startuml
 !include_once https://raw.githubusercontent.com/chilit-nl/plantuml-event-modeling/main/event-modeling-lib.iuml
