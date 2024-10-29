@@ -1,5 +1,16 @@
 
-# Brain Storming and The Plot
+# Спецификация проекта блоа о промышленносте Беларуси и Китая
+
+## Функциональные требования
+
+Функциональные требования представлены в виде Use Case' диаграммы и сценария одного из
+вариантов исопльзования.
+
+### Use Case диаграмма
+
+Пример функциональных требований в виде диаграммы:
+
+Brain Storming and The Plot
 
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
@@ -27,7 +38,7 @@ $renderEventModelingDiagram()
 ![](Exercise3/task3.png)
 
 
-# The Story Board
+The Story Board
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
@@ -64,7 +75,7 @@ $renderEventModelingDiagram()
 
 ![](Exercise3/task3-1.png)
 
-# Identify inputs
+Identify inputs
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
@@ -108,7 +119,7 @@ $renderEventModelingDiagram()
 
 
 
-# Organize into swimlanes
+Organize into swimlanes
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
